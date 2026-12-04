@@ -1,0 +1,8 @@
+results/
+DE_results/
+test_DE/
+*.log
+scores_*.tsv
+paired_concentration_auc_differences.tsv
+model_log2fc_selected.tsv
+model_log2fc_histogram_*.png
